@@ -72,9 +72,8 @@ public class TemperatureConverterFrame extends JFrame {
         themeToggle.setFont(labelFont);
 
         clearHistoryButton.setText("Clear History");
-        clearHistoryButton.setBorder(new LineBorder(Theme.danger()));
-        clearHistoryButton.setBackground(Theme.danger());
-        clearHistoryButton.setForeground(Color.WHITE);
+        clearHistoryButton.setBackground(Color.BLACK);
+        clearHistoryButton.setForeground(Color.BLACK);
         clearHistoryButton.setFocusPainted(false);
     }
 
